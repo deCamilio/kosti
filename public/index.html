@@ -158,7 +158,7 @@ async function throwDice(){
  hideMsg();
  if(NET){S.phase='busy';hud();send({t:'roll'});return}
  const r=await doRoll();
- if(r==='bust'){msg(S.turn?'У соперника неудача!':'Неудача! Очки раунда потеряны',1600);await wait(1800);S.round[S.turn]=0;return endTurn()}
+ if(r==='bust'){msg(S.turn?'У соперника неудача!':'Лох-Пидр! Очки раунда потеряны',1600);await wait(1800);S.round[S.turn]=0;return endTurn()}
  if(S.turn==1)aiPick()}
 async function doCont(){applySel();await throwDice()}
 async function doBank(){
